@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    height: 100dvh;
+}
+
+.imagem{
+    background-color: #0D2C3B;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+}
+
+.img{
+    width: 60%;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+}
+
+.main-form{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    padding: 30px;
+    gap: 10px;
+}
+
+.main-form h1{
+    text-align: center;
+}
+
+.main-form input{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+.dois{
+    display: flex;
+    gap: 15px;
+}
+
+.esqueceu{
+    font-size: 12px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #05AFF2;
+}
+
+.entrar{
+    color:rgb(255, 255, 255);
+    background-color: #05AFF2;
+}
+
+.inscreva{
+    display: flex;
+    gap: 5px;
+}
+
+.naoTem{
+    font-size: 12px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.inscre{
+    font-size: 12px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #05AFF2;
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Dashboard</h1>
+    <h2>Dados enviados: </h2>
+    <p id="saida"></p>
+
+    <script>
+        //pega os parâmetros da URL
+        const params = new URLSearchParams(window.location.search);
+
+        //captura o valor enviado pelo formulário (name="cidade")
+        const cidade = params.get("cidade");
+
+        //exibe no HTML
+        document.getElementById("saida").textContent = cidade
+            ? "Cidade escolhida: " + cidade
+            : "nenhuma cidade foi enviada.";
+    </script>
+</body>
+</html>
